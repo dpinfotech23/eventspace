@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Party Plot Booking System | EventSpace</title>
+  <meta name="description" content="Book premium party plots for weddings, events, and celebrations with ease." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i data-lucide="sparkles"></i></span>
+        EventSpace
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#venues" class="nav-link">Venues</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#search" class="btn btn-primary nav-cta">Book Now</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-badge">✦ Premium Event Venues</span>
+      <h1 class="hero-title">Find the Perfect Venue for Your <em>Special Event</em></h1>
+      <p class="hero-sub">Book premium party plots for weddings, birthdays, and corporate events. Verified venues, transparent pricing, instant booking.</p>
+      <div class="hero-actions">
+        <a href="#venues" class="btn btn-primary">Explore Venues</a>
+        <a href="#search" class="btn btn-outline">Book Now →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>500+</strong><span>Venues</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>12k+</strong><span>Bookings</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Rating</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-img-card">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=700&q=80" alt="Luxury outdoor wedding venue with elegant lighting" />
+        <div class="hero-img-badge">
+          <i data-lucide="shield-check"></i>
+          <span>Verified Venues</span>
+        </div>
+      </div>
+      <div class="hero-float-card">
+        <div class="float-icon"><i data-lucide="calendar-check"></i></div>
+        <div>
+          <strong>Booked Today</strong>
+          <span>Royal Gardens, Ahmedabad</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SEARCH SECTION ========== -->
+  <section class="search-section" id="search">
+    <div class="container">
+      <div class="search-card">
+        <h2 class="search-title">Find Your Ideal Venue</h2>
+        <div class="search-form">
+          <div class="search-field">
+            <label><i data-lucide="map-pin"></i> Location</label>
+            <select>
+              <option value="">Select City</option>
+              <option>Ahmedabad</option>
+              <option>Surat</option>
+              <option>Vadodara</option>
+              <option>Rajkot</option>
+              <option>Mumbai</option>
+              <option>Delhi</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label><i data-lucide="calendar"></i> Date</label>
+            <input type="date" />
+          </div>
+          <div class="search-field">
+            <label><i data-lucide="users"></i> Capacity</label>
+            <select>
+              <option value="">Guests</option>
+              <option>50 – 150</option>
+              <option>150 – 300</option>
+              <option>300 – 500</option>
+              <option>500 – 1000</option>
+              <option>1000+</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label><i data-lucide="tag"></i> Event Type</label>
+            <select>
+              <option value="">Event Type</option>
+              <option>Wedding</option>
+              <option>Birthday</option>
+              <option>Corporate</option>
+              <option>Reception</option>
+              <option>Anniversary</option>
+            </select>
+          </div>
+          <button class="btn btn-primary search-btn" onclick="handleSearch()">
+            <i data-lucide="search"></i> Search
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED VENUES ========== -->
+  <section class="section" id="venues">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curated Picks</span>
+        <h2 class="section-title">Featured Party Plots</h2>
+        <p class="section-sub">Hand-picked premium venues for every occasion and budget</p>
+      </div>
+      <div class="venues-grid">
+
+        <div class="venue-card">
+          <div class="venue-img-wrap">
+            <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=500&q=80" alt="Royal Gardens wedding venue" />
+            <span class="venue-badge">Popular</span>
+          </div>
+          <div class="venue-body">
+            <div class="venue-meta">
+              <span><i data-lucide="map-pin"></i> Ahmedabad</span>
+              <span><i data-lucide="users"></i> 500 guests</span>
+            </div>
+            <h3>Royal Gardens</h3>
+            <p>Sprawling lush lawns with a grand pavilion, perfect for large weddings and receptions.</p>
+            <div class="venue-footer">
+              <div class="venue-price">₹75,000 <small>/ day</small></div>
+              <button class="btn btn-sm">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-img-wrap">
+            <img src="https://images.unsplash.com/photo-1478146059778-26028b07395a?w=500&q=80" alt="The Grand Ballroom venue" />
+            <span class="venue-badge gold">Premium</span>
+          </div>
+          <div class="venue-body">
+            <div class="venue-meta">
+              <span><i data-lucide="map-pin"></i> Surat</span>
+              <span><i data-lucide="users"></i> 800 guests</span>
+            </div>
+            <h3>The Grand Ballroom</h3>
+            <p>Opulent interiors with crystal chandeliers and a dedicated bridal suite for unforgettable celebrations.</p>
+            <div class="venue-footer">
+              <div class="venue-price">₹1,20,000 <small>/ day</small></div>
+              <button class="btn btn-sm">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-img-wrap">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=500&q=80" alt="Sunset Lawn venue" />
+            <span class="venue-badge green">Available</span>
+          </div>
+          <div class="venue-body">
+            <div class="venue-meta">
+              <span><i data-lucide="map-pin"></i> Vadodara</span>
+              <span><i data-lucide="users"></i> 300 guests</span>
+            </div>
+            <h3>Sunset Lawn</h3>
+            <p>Open-air lawn venue with stunning sunset views, ideal for intimate gatherings and birthday parties.</p>
+            <div class="venue-footer">
+              <div class="venue-price">₹45,000 <small>/ day</small></div>
+              <button class="btn btn-sm">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-img-wrap">
+            <img src="https://images.unsplash.com/photo-1561489422-45c1f625c5ce?w=500&q=80" alt="Heritage Palace venue" />
+          </div>
+          <div class="venue-body">
+            <div class="venue-meta">
+              <span><i data-lucide="map-pin"></i> Rajkot</span>
+              <span><i data-lucide="users"></i> 600 guests</span>
+            </div>
+            <h3>Heritage Palace</h3>
+            <p>A majestic heritage property with royal architecture, lush gardens, and world-class catering services.</p>
+            <div class="venue-footer">
+              <div class="venue-price">₹95,000 <small>/ day</small></div>
+              <button class="btn btn-sm">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-img-wrap">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500&q=80" alt="Azure Terrace venue" />
+            <span class="venue-badge">New</span>
+          </div>
+          <div class="venue-body">
+            <div class="venue-meta">
+              <span><i data-lucide="map-pin"></i> Ahmedabad</span>
+              <span><i data-lucide="users"></i> 200 guests</span>
+            </div>
+            <h3>Azure Terrace</h3>
+            <p>Rooftop venue with panoramic city views, modern décor, and flexible spaces for corporate events.</p>
+            <div class="venue-footer">
+              <div class="venue-price">₹60,000 <small>/ day</small></div>
+              <button class="btn btn-sm">View Details</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-img-wrap">
+            <img src="https://images.unsplash.com/photo-1532117182044-031e7cd916ee?w=500&q=80" alt="Pearl Convention Hall" />
+            <span class="venue-badge gold">Premium</span>
+          </div>
+          <div class="venue-body">
+            <div class="venue-meta">
+              <span><i data-lucide="map-pin"></i> Mumbai</span>
+              <span><i data-lucide="users"></i> 1000 guests</span>
+            </div>
+            <h3>Pearl Convention Hall</h3>
+            <p>Grand convention hall with advanced AV setup, ideal for large weddings and high-profile corporate events.</p>
+            <div class="venue-footer">
+              <div class="venue-price">₹2,00,000 <small>/ day</small></div>
+              <button class="btn btn-sm">View Details</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="text-center mt-40">
+        <a href="#" class="btn btn-outline">View All Venues →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AMENITIES ========== -->
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What's Included</span>
+        <h2 class="section-title">Services & Amenities</h2>
+        <p class="section-sub">Everything you need for a flawless event, all in one place</p>
+      </div>
+      <div class="amenities-grid">
+        <div class="amenity-card">
+          <div class="amenity-icon"><i data-lucide="utensils"></i></div>
+          <h4>Catering</h4>
+          <p>Curated menus from top chefs, tailored to your taste and dietary needs.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon"><i data-lucide="flower-2"></i></div>
+          <h4>Decoration</h4>
+          <p>Stunning floral arrangements and themed décor crafted by professional designers.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon"><i data-lucide="car"></i></div>
+          <h4>Parking</h4>
+          <p>Ample on-site parking with valet services available at select premium venues.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon"><i data-lucide="music"></i></div>
+          <h4>DJ & Music</h4>
+          <p>Professional DJ setups with premium sound systems for every occasion.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon"><i data-lucide="lamp-desk"></i></div>
+          <h4>Lighting</h4>
+          <p>Ambient and stage lighting solutions that transform any space dramatically.</p>
+        </div>
+        <div class="amenity-card">
+          <div class="amenity-icon"><i data-lucide="shield"></i></div>
+          <h4>Security</h4>
+          <p>Trained security personnel ensuring a safe and smooth event experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-image">
+          <img src="https://images.unsplash.com/photo-1478146059778-26028b07395a?w=600&q=80" alt="Premium event setup" />
+          <div class="why-float">
+            <i data-lucide="award"></i>
+            <div>
+              <strong>#1 Rated</strong>
+              <span>Booking Platform</span>
+            </div>
+          </div>
+        </div>
+        <div class="why-content">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title left">The EventSpace Difference</h2>
+          <p class="section-sub left">We don't just list venues — we curate experiences. Every property on our platform goes through a rigorous verification process.</p>
+          <div class="why-features">
+            <div class="why-feature">
+              <div class="why-icon"><i data-lucide="badge-check"></i></div>
+              <div>
+                <h4>Verified Venues</h4>
+                <p>Every venue is personally inspected and certified for quality, safety, and amenities.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-icon"><i data-lucide="indian-rupee"></i></div>
+              <div>
+                <h4>Transparent Pricing</h4>
+                <p>No hidden charges. What you see is what you pay — complete breakdown upfront.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-icon"><i data-lucide="zap"></i></div>
+              <div>
+                <h4>Easy Booking</h4>
+                <p>Book your venue in under 5 minutes with our streamlined online process.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-icon"><i data-lucide="headphones"></i></div>
+              <div>
+                <h4>24/7 Support</h4>
+                <p>Dedicated event coordinators available round the clock for any assistance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Simple Process</span>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">Book your dream venue in just three simple steps</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i data-lucide="search"></i></div>
+          <h3>Search Venue</h3>
+          <p>Enter your location, date, and guest count to instantly discover available venues near you.</p>
+        </div>
+        <div class="step-connector"><i data-lucide="arrow-right"></i></div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i data-lucide="calendar-check"></i></div>
+          <h3>Select Date</h3>
+          <p>Browse our verified listings, compare amenities, pricing, and photos to find the perfect match.</p>
+        </div>
+        <div class="step-connector"><i data-lucide="arrow-right"></i></div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i data-lucide="party-popper"></i></div>
+          <h3>Book Instantly</h3>
+          <p>Confirm your booking with a secure payment and receive instant confirmation for your event.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Happy Clients</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-sub">Real experiences from real families and event organizers</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"EventSpace made our wedding planning an absolute breeze. The Royal Gardens was exactly as shown — breathtakingly beautiful. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Wedding, Ahmedabad</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured-testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"We organized our company's annual conference through EventSpace. The venue coordination and support team were exceptional. Our 600 guests were thoroughly impressed."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div>
+              <strong>Rahul Mehta</strong>
+              <span>Corporate Event, Surat</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Booked Sunset Lawn for my daughter's 18th birthday party. The transparent pricing and seamless booking experience made all the difference. Amazing platform!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <strong>Anjali Patel</strong>
+              <span>Birthday Party, Vadodara</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BANNER ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-content">
+          <span class="section-tag light">Limited Slots Available</span>
+          <h2>Book Your Dream Venue Today</h2>
+          <p>Join over 12,000 happy families who celebrated with EventSpace. Your perfect event starts here.</p>
+          <div class="cta-actions">
+            <a href="#search" class="btn btn-white">Get Started →</a>
+            <a href="#contact" class="btn btn-outline-white">Talk to Us</a>
+          </div>
+        </div>
+        <div class="cta-image">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=500&q=80" alt="Celebrate your special event" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-sub">Have questions? Our team is here to help you plan the perfect event.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+            <div>
+              <h4>Office Address</h4>
+              <p>EventSpace HQ, SG Highway,<br>Ahmedabad – 380015, Gujarat</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i data-lucide="phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 98765 43210<br>+91 79 2600 1234</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i data-lucide="mail"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>hello@eventspace.in<br>support@eventspace.in</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i data-lucide="clock"></i></div>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+          <!-- Map placeholder -->
+          <div class="map-placeholder">
+            <i data-lucide="map"></i>
+            <span>SG Highway, Ahmedabad</span>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleContactSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 00000 00000" />
+            </div>
+            <div class="form-group">
+              <label>Event Type</label>
+              <select>
+                <option value="">Select event type</option>
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Corporate</option>
+                <option>Reception</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label>Message</label>
+            <textarea rows="4" placeholder="Tell us about your event..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-btn">
+            <i data-lucide="send"></i> Send Message
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i data-lucide="check-circle"></i> Message sent! We'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon"><i data-lucide="sparkles"></i></span>
+            EventSpace
+          </a>
+          <p>Gujarat's most trusted platform for booking premium party plots and event venues. Creating unforgettable memories since 2020.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#venues">Browse Venues</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Popular Venues</h5>
+          <ul>
+            <li><a href="#">Royal Gardens, Ahmedabad</a></li>
+            <li><a href="#">The Grand Ballroom, Surat</a></li>
+            <li><a href="#">Heritage Palace, Rajkot</a></li>
+            <li><a href="#">Pearl Convention, Mumbai</a></li>
+            <li><a href="#">Sunset Lawn, Vadodara</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="contact-list">
+            <li><i data-lucide="map-pin"></i> SG Highway, Ahmedabad – 380015</li>
+            <li><i data-lucide="phone"></i> +91 98765 43210</li>
+            <li><i data-lucide="mail"></i> hello@eventspace.in</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 EventSpace. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
